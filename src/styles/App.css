@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  color-scheme: dark;
+  --background: #eef4fb;
+  --surface: #ffffff;
+  --surface-secondary: #f6f9ff;
+  --text-primary: #0f1d39;
+  --text-secondary: #5a6b8c;
+  --border: #d9e2ef;
+  --primary: #3467ff;
+  --primary-dark: #274eb7;
+  --danger: #e53e3e;
+  --shadow: 0 18px 45px rgba(29, 74, 176, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+  color: var(--text-primary);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.content-wrapper {
+  width: min(1200px, calc(100% - 40px));
+  margin: 0 auto 40px;
+  padding-bottom: 20px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  margin-top: 24px;
+}
+
+.top-panel {
+  margin-top: 20px;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.panel-heading h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.65rem, 2vw, 2.4rem);
+}
+
+.panel-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.action-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.primary-button,
+.secondary-button,
+.outline-button,
+.danger-button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.primary-button {
+  color: #fff;
+  background: var(--primary);
+}
+
+.primary-button:hover {
+  background: var(--primary-dark);
+}
+
+.secondary-button {
+  color: var(--primary);
+  background: rgba(52, 103, 255, 0.12);
+}
+
+.secondary-button:hover {
+  background: rgba(52, 103, 255, 0.2);
+}
+
+.outline-button {
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid var(--border);
+}
+
+.outline-button:hover {
+  background: var(--surface-secondary);
+}
+
+.danger-button {
+  color: #fff;
+  background: var(--danger);
+}
+
+.danger-button:hover {
+  filter: brightness(0.95);
+}
+
+.error-card {
+  margin: 24px auto;
+  width: min(100%, 920px);
+  padding: 24px;
+  border-radius: 20px;
+  background: #fff5f5;
+  color: #8b1c1c;
+  border: 1px solid #f1c0c0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .panel-heading,
+  .action-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .action-row {
+    margin-top: 16px;
+  }
+}

@@ -1,0 +1,37 @@
+.loader-container {
+  display: grid;
+  place-items: center;
+  padding: 48px 0;
+  gap: 16px;
+}
+
+.loader-spinner {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 8px solid rgba(52, 103, 255, 0.15);
+  border-top-color: var(--primary);
+  animation: spin 1s linear infinite;
+}
+
+.loader-container p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.empty-state {
+  padding: 48px 24px;
+  background: var(--surface-secondary);
+  border: 1px dashed var(--border);
+  border-radius: 20px;
+  text-align: center;
+  color: var(--text-secondary);
+  margin-top: 18px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
